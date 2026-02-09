@@ -49,3 +49,35 @@ Animated visualizations explaining core concepts in diffusion models, flow match
 ### Editing with Target Prompt Guidance
 
 ![Editing](DNAEdit/rec_edit.gif)
+
+## References
+
+If you find these visualizations helpful, please consider citing the related papers:
+
+- **FIVE-Bench** (ICCV 2025) - A fine-grained video editing benchmark for evaluating emerging diffusion and rectified flow models
+- **DNAEdit** - Direct Noise Alignment for text-guided rectified flow editing
+- **SplitFlow** - Flow decomposition for inversion-free text-to-image editing
+
+```bibtex
+@inproceedings{li2025five,
+  title={Five-bench: A fine-grained video editing benchmark for evaluating emerging diffusion and rectified flow models},
+  author={Li, Minghan and Xie, Chenxi and Wu, Yichen and Zhang, Lei and Wang, Mengyu},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
+  pages={16672--16681},
+  year={2025}
+}
+
+@article{xie2025dnaedit,
+  title={DNAEdit: Direct Noise Alignment for Text-Guided Rectified Flow Editing},
+  author={Xie, Chenxi and Li, Minghan and Li, Shuai and Wu, Yuhui and Yi, Qiaosi and Zhang, Lei},
+  journal={arXiv preprint arXiv:2506.01430},
+  year={2025}
+}
+
+@article{yoon2025splitflow,
+  title={SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing},
+  author={Yoon, Sung-Hoon and Li, Minghan and Beaudouin, Gaspard and Wen, Congcong and Azhar, Muhammad Rafay and Wang, Mengyu},
+  journal={arXiv preprint arXiv:2510.25970},
+  year={2025}
+}
+```
