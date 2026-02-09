@@ -55,8 +55,8 @@ Animated visualizations explaining core concepts in diffusion models, flow match
 If you find these visualizations helpful, please consider citing the related papers:
 
 - **FIVE-Bench** (ICCV 2025) - A fine-grained video editing benchmark for evaluating emerging diffusion and rectified flow models
-- **DNAEdit** - Direct Noise Alignment for text-guided rectified flow editing
-- **SplitFlow** - Flow decomposition for inversion-free text-to-image editing
+- **DNAEdit** (NeurIPS 2025 Spotlight) - Direct Noise Alignment for text-guided rectified flow editing
+- **SplitFlow** (NeurIPS 2025) - Flow decomposition for inversion-free text-to-image editing
 
 ```bibtex
 @inproceedings{li2025five,
@@ -70,14 +70,14 @@ If you find these visualizations helpful, please consider citing the related pap
 @article{xie2025dnaedit,
   title={DNAEdit: Direct Noise Alignment for Text-Guided Rectified Flow Editing},
   author={Xie, Chenxi and Li, Minghan and Li, Shuai and Wu, Yuhui and Yi, Qiaosi and Zhang, Lei},
-  journal={arXiv preprint arXiv:2506.01430},
+  journal={NeurIPS 2025 (Spotlight)},
   year={2025}
 }
 
 @article{yoon2025splitflow,
   title={SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing},
   author={Yoon, Sung-Hoon and Li, Minghan and Beaudouin, Gaspard and Wen, Congcong and Azhar, Muhammad Rafay and Wang, Mengyu},
-  journal={arXiv preprint arXiv:2510.25970},
+  journal={NeurIPS 2025},
   year={2025}
 }
 ```
